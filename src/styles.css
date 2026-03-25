@@ -1,0 +1,256 @@
+body {
+    margin: 0;
+    font-family: "Segoe UI", sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+/* Container */
+.container {
+    max-width: 1000px;
+    margin: auto;
+    padding: 40px 20px;
+}
+
+/* Card */
+.card {
+    padding: 25px;
+    border-radius: 15px;
+    background: linear-gradient(135deg, #6a82fb, #fc5c7d);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+    animation: fadeIn 0.5s ease-in-out;
+    color: white;
+}
+
+/* Heading */
+.title {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #333;
+    font-size: 26px;
+    font-weight: bold;
+}
+
+/* Search */
+.search-input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: none;
+    border-radius: 8px;
+    background: rgba(205, 4, 4, 0.2);
+    color: rgb(10, 10, 10);
+    font-size: 14px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.search-input::placeholder {
+    color: #f8f3f3;
+}
+
+.search-input:focus {
+    background: #8897e7;
+    box-shadow: 0 0 0 2px #667eea;
+}
+
+/* Buttons */
+.btn {
+    padding: 10px 15px;
+    margin: 5px;
+    border: none;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-size: 13px;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+
+/* Table Wrapper */
+.table-container {
+    margin-top: 20px;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+/* Table */
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(6px);
+}
+
+/* Header */
+.table th {
+    padding: 12px;
+    text-align: left;
+    color: white;
+    background: linear-gradient(135deg, #6a82fb, #fc5c7d);
+    font-weight: 600;
+}
+
+/* Rows */
+.table td {
+    padding: 12px;
+    color: #f1f1f1;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+/* Hover */
+.table tr:hover {
+    background: rgba(102, 126, 234, 0.25);
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.table tr:nth-child(even) {
+    background: rgba(255, 255, 255, 0.05);
+}
+
+
+/* Loader */
+.loader {
+    text-align: center;
+    margin: 20px;
+    font-weight: bold;
+    color: #555;
+}
+
+/* Empty state */
+.empty {
+    text-align: center;
+    color: #292626;
+    margin-top: 20px;
+    font-weight: 500;
+}
+
+/* Back button */
+.back-btn {
+    margin-bottom: 15px;
+}
+
+/* Card details */
+.card p {
+    margin: 8px 0;
+    font-size: 14px;
+}
+
+
+/* Detail Page Container */
+.detail-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Detail Card */
+.detail-card {
+    width: 400px;
+    padding: 30px;
+    border-radius: 15px;
+
+    background: linear-gradient(135deg, #6a82fb, #fc5c7d);
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    animation: fadeIn 0.5s ease-in-out;
+
+    text-align: center;
+    color: white;
+}
+
+.detail-card:hover {
+    transform: translateY(-5px);
+    transition: 0.3s;
+}
+
+/* Title */
+.detail-title {
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/* Each row */
+.detail-item {
+    display: flex;
+    justify-content: space-between;
+    margin: 10px 0;
+    padding: 8px;
+    border-bottom: 1px solid #eee;
+    color: #ddd;
+}
+
+.detail-item span {
+    font-weight: bold;
+    color: #ddd;
+}
+
+.detail-item p {
+    margin: 0;
+    color: #fff;
+}
+
+/* Back button spacing */
+.back-btn {
+    margin-bottom: 15px;
+}
+
+/* Animation */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .container {
+        padding: 20px;
+    }
+
+    .table th,
+    .table td {
+        font-size: 12px;
+        padding: 8px;
+    }
+}
+
+
+/* Loader Container */
+.loader-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 30px 0;
+}
+
+/* Spinner */
+.spinner {
+    width: 45px;
+    height: 45px;
+    border: 5px solid #e0e0e0;
+    border-top: 5px solid #667eea;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+    margin-bottom: 10px;
+}
+
+/* Animation */
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
