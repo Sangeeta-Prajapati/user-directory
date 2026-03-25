@@ -93,25 +93,33 @@ src/
 
 ## 🚀 Getting Started
 
-### 1. Clone the repository
+ 1. Clone the repository
 
 ```bash
 git clone <https://github.com/Sangeeta-Prajapati/user-directory.git>
 cd user-directory
+```
 
 2. Install dependencies
-``` npm install
+```bash
+ npm install
 ```
 
 
 3. Run the project
-``` npm start
+ ``` bash
+npm start
 ```
 
+
 ## 🌍 Live Demo
+ https://user-directory-pink-tau.vercel.app/
 
 
-
+## 🌍 Deployment
+### Vercel
+- Connect GitHub repo
+- Auto deploy on push
 
 ## 💡 Key Highlights
 - Component-based architecture
